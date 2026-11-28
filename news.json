@@ -1,41 +1,41 @@
 {
-  "updated": "Nov 28",
+  "updated": "Nov 29",
   "items": [
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Report: fans run a leaked GTA 6 build on PC at ~24fps; no official port yet.",
-      "url": "https://kz.kursiv.media/en/2026-11-27/engk-tank-enthusiasts-get-gta-iv-running-on-pc-ahead-of-official-pc-release/"
-    },
-    {
-      "tag": "Luna Ultra",
-      "color": "#ffd60a",
-      "text": "Luna Ultra gets first discount: $729.99 (was $770).",
-      "url": "https://9to5toys.com/2026/11/26/insta360-flagship-luna-ultra-8k-camera-gets-its-first-ever-discount-black-friday/"
+      "text": "BBC: fans use AI tools to build unofficial GTA 6 PC ports; no official PC yet.",
+      "url": "https://explainx.ai/blog/gta-6-ai-unofficial-pc-port-bbc-take-two-dmca-november-2026"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "OpenAI countersues Apple in trade secrets fight.",
-      "url": "https://cnn.com/2026/11/27/tech/openai-apple-countersuit"
+      "text": "OpenAI countersuit accuses Apple of supplier sabotage.",
+      "url": "https://www.theweek.in/news/biz-tech/2026/11/28/ai-hardware-war-openai-accuses-apple-of-bullying-suppliers-and-trapping-employees.html"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Square Enix credits Switch 2 for strong results.",
-      "url": "https://www.nintendolife.com/news/2026/11/square-enix-says-its-efforts-supporting-switch-2-have-contributed-to-its-strong-financial-results"
+      "text": "Yooka-Laylee Definitive Edition hits Switch 2 Dec 15.",
+      "url": "https://www.playtonicgames.com/news/yooka-laylee-and-the-impossible-lair-definitive-edition-arrives-december-15th/"
     },
     {
       "tag": "Games",
       "color": "#34c759",
-      "text": "Silksong's free Sea of Sorrow expansion lands Dec 11.",
-      "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date"
+      "text": "Warframe: Tau launches Dec 9 as a free update.",
+      "url": "https://store.steampowered.com/news/app/230410/view/689775303935919548"
     },
     {
       "tag": "Apple",
       "color": "#c7c7cc",
-      "text": "Apple confirms Siri AI usage limits; iOS 27.3 due Dec.",
+      "text": "Rumor: Siri AI capped at 20 tokens a day per device.",
       "url": "https://appdook.com/news/apple-news-roundup-2026-11-28"
+    },
+    {
+      "tag": "Luna Ultra",
+      "color": "#ffd60a",
+      "text": "Nothing new today; latest firmware is still v1.1.22.",
+      "url": "https://www.skyorbits.tech/updates/insta360-luna-ultra"
     }
   ]
 }
