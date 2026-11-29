@@ -1,16 +1,10 @@
 {
-  "updated": "Nov 29",
+  "updated": "Nov 30",
   "deadline": {
     "gw": 13,
     "time": "2026-12-01T18:30:00Z"
   },
   "liverpool": [
-    {
-      "opp": "Everton",
-      "venue": "A",
-      "comp": "PL",
-      "time": "2026-11-29T12:00:00Z"
-    },
     {
       "opp": "Sunderland",
       "venue": "H",
@@ -28,6 +22,12 @@
       "venue": "H",
       "comp": "UCL",
       "time": "2026-12-09T20:00:00Z"
+    },
+    {
+      "opp": "Leeds",
+      "venue": "H",
+      "comp": "PL",
+      "time": "2026-12-12T15:00:00Z"
     }
   ],
   "problems": [
