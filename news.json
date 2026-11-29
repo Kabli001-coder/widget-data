@@ -1,35 +1,35 @@
 {
-  "updated": "Nov 29",
+  "updated": "Nov 30",
   "items": [
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "BBC: fans use AI tools to build unofficial GTA 6 PC ports; no official PC yet.",
-      "url": "https://explainx.ai/blog/gta-6-ai-unofficial-pc-port-bbc-take-two-dmca-november-2026"
-    },
-    {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "OpenAI countersuit accuses Apple of supplier sabotage.",
-      "url": "https://www.theweek.in/news/biz-tech/2026/11/28/ai-hardware-war-openai-accuses-apple-of-bullying-suppliers-and-trapping-employees.html"
+      "text": "Still no official PC or Switch 2 version; fan PC ports survive takedowns.",
+      "url": "https://en.gamegpu.com/news/igry/proval-borby-rockstar-games-s-portami-gta-6-mozhet-vynudit-sony-vypustit-god-of-war-laufey-na-pk-v-pervyj-den"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Monster Hunter Wilds preloads open; Switch 2 out Dec 4.",
+      "text": "Monster Hunter Wilds tops eShop preloads; out Dec 4.",
       "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
     },
     {
       "tag": "Games",
       "color": "#34c759",
-      "text": "Warframe: Tau launches Dec 9 as a free update.",
-      "url": "https://store.steampowered.com/news/app/230410/view/689775303935919548"
+      "text": "Todd Howard: Elder Scrolls 6 progressing really well.",
+      "url": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-director-todd-howard-says-elder-scrolls-6-is-progressing-really-well-and-the-majority-of-the-studio-is-working-on-the-skyrim-successor-we-have-long-pre-productions-on-things-so-that-we-feel-good-about-them"
+    },
+    {
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Report: Google halts Belgian data centre over permit.",
+      "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Anthropic denies Claude is trained to sabotage work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      "text": "Report: Samsung to debut humanoid prototype at CES.",
+      "url": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
     },
     {
       "tag": "Luna Ultra",
