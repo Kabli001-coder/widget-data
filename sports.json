@@ -38,12 +38,12 @@
     {
       "comp": "Premier Padel",
       "title": "SF: Tapia/Coello v Bautista",
-      "sub": "Rain delay: Mon 30 Nov, ~6 AM"
+      "sub": "Mon 30 Nov, after 1st semi-final"
     },
     {
       "comp": "Premier Padel",
       "title": "SF: Alfonso/Libaak v Jofre",
-      "sub": "Rain delay: Mon 30 Nov, ~3 AM"
+      "sub": "Under way now, Mon 30 Nov"
     },
     {
       "comp": "Premier Padel",
@@ -53,18 +53,18 @@
   ],
   "big": [
     {
-      "comp": "Premier League",
-      "title": "Arsenal v Manchester City",
-      "sub": "Sun 29 Nov, 7:30 PM",
-      "time": "2026-11-29T16:30:00Z",
-      "league": "eng.1"
+      "comp": "La Liga",
+      "title": "Real Sociedad v Real Madrid",
+      "sub": "Wed 2 Dec, 9:00 PM",
+      "time": "2026-12-02T18:00:00Z",
+      "league": "esp.1"
     },
     {
-      "comp": "Bundesliga",
-      "title": "Dortmund v Bayer Leverkusen",
-      "sub": "Sun 29 Nov, 9:30 PM",
-      "time": "2026-11-29T18:30:00Z",
-      "league": "ger.1"
+      "comp": "La Liga",
+      "title": "Barcelona v Atletico Madrid",
+      "sub": "Wed 2 Dec, 11:30 PM",
+      "time": "2026-12-02T20:30:00Z",
+      "league": "esp.1"
     }
   ]
 }
