@@ -4,32 +4,32 @@
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "No PC version announced yet; RDR2 hits record 105K Steam players as fans wait.",
-      "url": "https://gamingroute.com/rdr2-steam-player-record/"
+      "text": "Patch 1.0.2.2 fixes crashes and Wanted bug; still no PC or Switch 2 version.",
+      "url": "https://happygamer.com/gta-6-day-11-live-updates-187970/"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Monster Hunter Wilds tops eShop preloads; out Dec 4.",
-      "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-november-29-2026/"
+      "text": "Nintendo report: Metroid: Ravenus due January 2027.",
+      "url": "https://en.gamespark.jp/article/2026/11/30/2823.html"
     },
     {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Todd Howard: Elder Scrolls 6 progressing really well.",
-      "url": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-director-todd-howard-says-elder-scrolls-6-is-progressing-really-well-and-the-majority-of-the-studio-is-working-on-the-skyrim-successor-we-have-long-pre-productions-on-things-so-that-we-feel-good-about-them"
-    },
-    {
-      "tag": "Apple",
-      "color": "#c7c7cc",
-      "text": "OpenAI countersues Apple over trade secrets.",
-      "url": "https://arynews.tv/openai-countersues-apple-for-stealing-trade-secrets"
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "WSJ report: SpaceX and Tesla closing in on merger.",
+      "url": "https://wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Report: Samsung to debut humanoid prototype at CES.",
-      "url": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
+      "text": "Amazon to sell its Trainium AI chips by end of 2027.",
+      "url": "https://techinasia.com/news/amazon-takes-nvidia-plans-sell-ai-chips"
+    },
+    {
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "OpenAI countersues Apple; Apple calls it a distraction.",
+      "url": "https://theaiinsider.tech/2026/11/30/openai-countersues-apple-alleging-it-pressured-vendors-to-block-its-hardware-push/"
     },
     {
       "tag": "Luna Ultra",
