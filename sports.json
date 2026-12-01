@@ -1,8 +1,8 @@
 {
-  "updated": "Dec 1",
+  "updated": "Dec 2",
   "deadline": {
-    "gw": 13,
-    "time": "2026-12-01T18:30:00Z"
+    "gw": 14,
+    "time": "2026-12-05T11:00:00Z"
   },
   "liverpool": [
     {
@@ -43,7 +43,7 @@
     {
       "comp": "Premier Padel Finals",
       "title": "Barcelona Finals",
-      "sub": "Starts Thu 10 Dec, 3:00 PM"
+      "sub": "QFs from Thu 10 Dec, 3:00 PM"
     },
     {
       "comp": "Premier Padel",
