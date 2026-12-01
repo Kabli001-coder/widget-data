@@ -1,41 +1,41 @@
 {
-  "updated": "Dec 1",
+  "updated": "Dec 2",
   "items": [
     {
       "tag": "Apple",
       "color": "#c7c7cc",
-      "text": "Apple now says OpenAI stole at least 481 trade secrets, up from 104, in suit.",
-      "url": "https://bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg"
+      "text": "OpenAI countersues Apple, alleging trade-secret theft and supplier pressure.",
+      "url": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Update 1.003 rolling out; still no PC or Switch 2 news.",
+      "text": "Nothing new today; no official PC or Switch 2 version.",
       "url": "https://www.planetgta6.com/en/news/gta-6-update-01-003-000-rolls-out-phases/"
     },
     {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "Anthropic delays model training; OpenAI echoes call.",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      "tag": "Games",
+      "color": "#34c759",
+      "text": "Valve cancels February Steam Next Fest; next in June.",
+      "url": "https://thenextweb.com/news/valve-cancels-steam-next-fest-february-2027-review-delays"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Kirby Joy-Con 2 revealed; new Layton game announced.",
-      "url": "https://mynintendonews.com/2026/12/01/nintendo-announces-kirby-themed-nintendo-switch-2-joy-cons/"
+      "text": "Kirby Joy-Con 2 due Mar 4 at $109.99; preorders open.",
+      "url": "https://comicbook.com/gaming/news/nintendo-switch-2-is-finally-getting-its-first-special-edition-joy-con/"
     },
     {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "WSJ report: SpaceX and Tesla closing in on merger.",
-      "url": "https://wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Siri AI to add news from AP, BBC, CNN and others.",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
     },
     {
       "tag": "Luna Ultra",
       "color": "#ffd60a",
-      "text": "Nothing new today; latest firmware is still v1.1.22.",
-      "url": "https://www.skyorbits.tech/updates/insta360-luna-ultra"
+      "text": "Latest firmware is v1.2.7, adding Leica Portrait Mode.",
+      "url": "https://nicodottaphoto.com/firmware/insta360-luna-ultra-firmware-1-2-7/"
     }
   ]
 }
