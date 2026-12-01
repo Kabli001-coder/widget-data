@@ -37,18 +37,18 @@
   "padel": [
     {
       "comp": "Premier Padel",
-      "title": "Final: Tapia/Coello v Jofre",
-      "sub": "Mexico Major, result pending"
-    },
-    {
-      "comp": "Premier Padel",
-      "title": "Josemaria/Gonzalez win final",
-      "sub": "bt Fernandez/Calvo 6-4 6-3, Mexico"
+      "title": "Coello/Tapia win Mexico",
+      "sub": "bt Jofre/Esbri 6-2 4-6 6-3, final"
     },
     {
       "comp": "Premier Padel Finals",
       "title": "Barcelona Finals",
       "sub": "Starts Thu 10 Dec, time TBC"
+    },
+    {
+      "comp": "Premier Padel",
+      "title": "Josemaria/Gonzalez win final",
+      "sub": "bt Fernandez/Calvo 6-4 6-3, Mexico"
     }
   ],
   "big": [
