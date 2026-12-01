@@ -2,28 +2,28 @@
   "updated": "Dec 1",
   "items": [
     {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "Anthropic delays new model training six weeks; OpenAI echoes call to pace AI.",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Apple now says OpenAI stole at least 481 trade secrets, up from 104, in suit.",
+      "url": "https://bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Update 1.003 is out; still no PC or Switch 2 news.",
-      "url": "https://coinpedia.org/stock-market-news/gta-6-gets-new-update-today-what-it-means-for-ttwo-sony-and-microsoft-stock/"
+      "text": "Update 1.003 rolling out; still no PC or Switch 2 news.",
+      "url": "https://www.planetgta6.com/en/news/gta-6-update-01-003-000-rolls-out-phases/"
     },
     {
-      "tag": "Apple",
-      "color": "#c7c7cc",
-      "text": "Apple signs news publisher deals to power Siri AI.",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "Anthropic delays model training; OpenAI echoes call.",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
     },
     {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "AWS unveils Quick Docs, Sheets and Slides office apps.",
-      "url": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26"
+      "tag": "Switch 2",
+      "color": "#ff3b30",
+      "text": "Attack on Titan 3 demo is out; game launches Dec 10.",
+      "url": "https://simulationdaily.com/news/today-in-gaming-news-november-30-2026"
     },
     {
       "tag": "Tech",
