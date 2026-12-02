@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 2",
+  "updated": "Dec 3",
   "items": [
     {
       "tag": "GTA 6",
@@ -8,10 +8,10 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
     },
     {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "Nvidia's Huang admitted chips reached China: lawmakers.",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+      "tag": "Switch 2",
+      "color": "#ff3b30",
+      "text": "Report: Nintendo pushes publishers to game-key cards.",
+      "url": "https://nintendoeverything.com/nintendo-pushing-third-parties-towards-switch-2-game-key-cards/"
     },
     {
       "tag": "Luna Ultra",
@@ -20,22 +20,22 @@
       "url": "https://www.androidpolice.com/insta360-luna-ultra-730-deal/"
     },
     {
-      "tag": "Switch 2",
-      "color": "#ff3b30",
-      "text": "Kirby Joy-Con 2 due Mar 4 at $109.99; preorders open.",
-      "url": "https://comicbook.com/gaming/news/nintendo-switch-2-is-finally-getting-its-first-special-edition-joy-con/"
+      "tag": "Games",
+      "color": "#34c759",
+      "text": "Report: Xbox nears deal to sell Arkane Lyon.",
+      "url": "https://www.gamereactor.eu/xbox-arkane-lyon-sale-deal-blade-2028/"
     },
     {
       "tag": "Apple",
       "color": "#c7c7cc",
-      "text": "OpenAI countersues Apple, alleging trade-secret theft.",
-      "url": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"
+      "text": "Apple Intelligence hits China this month in iOS 27.3.",
+      "url": "https://macdailynews.com/2026/12/02/apple-intelligence-features-for-china-scheduled-for-december-public-release/"
     },
     {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "Amazon releases Ergo, a 1.1T-parameter open model.",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Nvidia's Huang admitted chips reached China: lawmakers.",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
     }
   ]
 }
