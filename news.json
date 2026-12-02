@@ -2,16 +2,22 @@
   "updated": "Dec 2",
   "items": [
     {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "Nvidia's Huang admitted under oath some AI chips reached China, lawmaker says.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
-    },
-    {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Fan-made PC port 'Foxhound' underway; not official.",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/"
+      "text": "Take-Two pulls 7,800 fan PC ports from GitHub, cites its 'commercial release'.",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+    },
+    {
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Nvidia's Huang admitted chips reached China: lawmakers.",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+    },
+    {
+      "tag": "Luna Ultra",
+      "color": "#ffd60a",
+      "text": "Luna Ultra drops to $730, its lowest price (was $770).",
+      "url": "https://www.androidpolice.com/insta360-luna-ultra-730-deal/"
     },
     {
       "tag": "Switch 2",
@@ -30,12 +36,6 @@
       "color": "#7aa2ff",
       "text": "Amazon releases Ergo, a 1.1T-parameter open model.",
       "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
-    },
-    {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "Meta's $299 Muse Charm AI wearable launches Dec 3.",
-      "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
     }
   ]
 }
