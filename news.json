@@ -2,22 +2,16 @@
   "updated": "Dec 2",
   "items": [
     {
-      "tag": "Apple",
-      "color": "#c7c7cc",
-      "text": "OpenAI countersues Apple, alleging trade-secret theft and supplier pressure.",
-      "url": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Nvidia's Huang admitted under oath some AI chips reached China, lawmaker says.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Nothing new today; PC still rumored for Q1 2027.",
-      "url": "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/"
-    },
-    {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "Claude arrives on Apple Watch with voice chat.",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
+      "text": "Fan-made PC port 'Foxhound' underway; not official.",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/"
     },
     {
       "tag": "Switch 2",
@@ -26,16 +20,22 @@
       "url": "https://comicbook.com/gaming/news/nintendo-switch-2-is-finally-getting-its-first-special-edition-joy-con/"
     },
     {
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "OpenAI countersues Apple, alleging trade-secret theft.",
+      "url": "https://qz.com/openai-accuses-apple-stealing-trade-secrets-pressuring-suppliers-113026"
+    },
+    {
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "Amazon releases Ergo, a 1.1T-parameter open model.",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+    },
+    {
       "tag": "Tech",
       "color": "#5ac8fa",
       "text": "Meta's $299 Muse Charm AI wearable launches Dec 3.",
       "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
-    },
-    {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Valve cancels February Steam Next Fest; next in June.",
-      "url": "https://thenextweb.com/news/valve-cancels-steam-next-fest-february-2027-review-delays"
     }
   ]
 }
