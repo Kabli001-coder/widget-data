@@ -6,12 +6,6 @@
   },
   "liverpool": [
     {
-      "opp": "Sunderland",
-      "venue": "H",
-      "comp": "PL",
-      "time": "2026-12-02T19:30:00Z"
-    },
-    {
       "opp": "Chelsea",
       "venue": "A",
       "comp": "PL",
@@ -28,22 +22,29 @@
       "venue": "H",
       "comp": "PL",
       "time": "2026-12-12T15:00:00Z"
+    },
+    {
+      "opp": "Bournemouth",
+      "venue": "H",
+      "comp": "EFL",
+      "time": "2026-12-16T20:00:00Z"
     }
   ],
   "problems": [
-    "Yalcouye: knee, out 6-10 weeks",
-    "Gross, Tavernier: 1 yellow off ban"
+    "Yalcouye: knee injury, out",
+    "Gross, Tavernier: 1 yellow off ban",
+    "Tavernier: was ill, sub in GW13"
   ],
   "padel": [
     {
       "comp": "Premier Padel",
       "title": "Coello/Tapia win Mexico",
-      "sub": "bt Jofre/Esbri 6-2 4-6 6-3, final"
+      "sub": "bt Jofre/Esbri 6-4 4-6 6-3, final"
     },
     {
       "comp": "Premier Padel Finals",
       "title": "Barcelona Finals",
-      "sub": "QFs from Thu 10 Dec, 3:00 PM"
+      "sub": "Thu 10 - Sun 13 Dec, time TBC"
     },
     {
       "comp": "Premier Padel",
@@ -54,17 +55,17 @@
   "big": [
     {
       "comp": "La Liga",
-      "title": "Real Sociedad v Real Madrid",
-      "sub": "Wed 2 Dec, 9:00 PM",
-      "time": "2026-12-02T18:00:00Z",
+      "title": "Athletic Club v Real Madrid",
+      "sub": "Sun 6 Dec, 6:15 PM",
+      "time": "2026-12-06T15:15:00Z",
       "league": "esp.1"
     },
     {
-      "comp": "La Liga",
-      "title": "Barcelona v Atletico Madrid",
-      "sub": "Wed 2 Dec, 11:30 PM",
-      "time": "2026-12-02T20:30:00Z",
-      "league": "esp.1"
+      "comp": "Premier League",
+      "title": "Tottenham v Arsenal",
+      "sub": "Sun 6 Dec, 7:30 PM",
+      "time": "2026-12-06T16:30:00Z",
+      "league": "eng.1"
     }
   ]
 }
