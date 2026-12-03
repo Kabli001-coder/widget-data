@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 3",
+  "updated": "Dec 4",
   "deadline": {
     "gw": 14,
     "time": "2026-12-05T11:00:00Z"
@@ -37,19 +37,19 @@
   ],
   "padel": [
     {
-      "comp": "Premier Padel",
-      "title": "Coello/Tapia win Mexico",
-      "sub": "bt Jofre/Esbri 6-4 4-6 6-3, final"
+      "comp": "Premier Padel Finals",
+      "title": "QF: Coello/Tapia v Navarro",
+      "sub": "+Di Nenno, Thu 10 Dec, after 7 PM"
     },
     {
       "comp": "Premier Padel Finals",
-      "title": "Barcelona Finals",
-      "sub": "QFs Thu 10 Dec, from 3:00 PM"
+      "title": "Barcelona Finals: QFs",
+      "sub": "Thu-Fri from 3 PM; semis Sat 1 PM"
     },
     {
       "comp": "Premier Padel",
-      "title": "Josemaria/Gonzalez win final",
-      "sub": "bt Fernandez/Calvo 6-4 6-3, Mexico"
+      "title": "Coello/Tapia win Mexico",
+      "sub": "bt Jofre/Esbri 6-4 4-6 6-3, final"
     }
   ],
   "big": [
