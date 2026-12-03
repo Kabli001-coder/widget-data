@@ -16,20 +16,20 @@
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Xenoblade 3 Switch 2 Edition, Rayman remake out today.",
-      "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
+      "text": "iFixit: EU Switch 2 gets easier-swap battery, 5/10.",
+      "url": "https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/"
+    },
+    {
+      "tag": "Security",
+      "color": "#5ac8fa",
+      "text": "Apple, Google, OpenAI back urgent post-quantum shift.",
+      "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
       "text": "OpenAI launches GPT-6.2 Cyber security model on AWS.",
       "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-    },
-    {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "Amazon launches Ergo, an open-weights coding AI model.",
-      "url": "https://fortune.com/2026/12/02/why-amazon-isnt-done-with-ai-models-yet"
     },
     {
       "tag": "Luna Ultra",
