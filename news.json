@@ -2,16 +2,10 @@
   "updated": "Dec 4",
   "items": [
     {
-      "tag": "GTA 6",
-      "color": "#ff4fa3",
-      "text": "Analyst estimate: GTA 6 has passed $5 billion in revenue, about 76% from PS5.",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/"
-    },
-    {
       "tag": "GTA 6 PC",
       "color": "#ff4fa3",
-      "text": "Rumor: fan PC port shuts down, founder reportedly held.",
-      "url": "https://www.notebookcheck.net/GTA-6-fan-made-PC-port-shuts-down-after-founder-s-alleged-600-000-AI-exploit.1466837.0.html"
+      "text": "Take-Two legal notices cite a GTA 6 PC \"commercial release\"; no date yet.",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
     },
     {
       "tag": "Switch 2",
@@ -22,14 +16,20 @@
     {
       "tag": "Games",
       "color": "#34c759",
-      "text": "Iron Man revealed: out 2027 on PS5, Xbox and PC.",
-      "url": "https://gizmodo.com/marvels-iron-man-takes-flight-in-official-reveal-trailer-2000848089"
+      "text": "The Witcher 4 teased for The Game Awards on Dec 10.",
+      "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week"
     },
     {
-      "tag": "Apple",
-      "color": "#c7c7cc",
-      "text": "App Store Awards: (Not Boring) Camera is iPhone app.",
-      "url": "https://www.macrumors.com/2026/12/03/apple-announces-2026-iphone-app-of-year/"
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Apple, Google, OpenAI urge post-quantum encryption now.",
+      "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/"
+    },
+    {
+      "tag": "GTA 6",
+      "color": "#ff4fa3",
+      "text": "Analyst estimate: GTA 6 tops $5B revenue, 76% on PS5.",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/"
     },
     {
       "tag": "AI",
