@@ -4,8 +4,8 @@
     {
       "tag": "GTA 6 PC",
       "color": "#ff4fa3",
-      "text": "Take-Two's GTA 6 PC takedowns reach about 13,800 GitHub repos; no PC date yet.",
-      "url": "https://kantan.news/news/take-two-expands-copyright-crackdown-approximately-14000-github-repositories-shut-down"
+      "text": "Take-Two takedown notices cite a 'commercial release' of GTA 6 on PC; no date.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
     },
     {
       "tag": "Switch 2",
@@ -14,28 +14,22 @@
       "url": "https://nintendoeverything.com/nintendo-download-december-3-2026-north-america-xenoblade-chronicles-3-nintendo-switch-2-edition-monster-hunter-wilds-rayman-more/"
     },
     {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "Nvidia CEO tells Senate its chips are being smuggled.",
-      "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
-    },
-    {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Dispatch Season 2 confirmed in development; no date.",
-      "url": "https://nintendoeverything.com/dispatch-season-2-announced/"
-    },
-    {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "DeepMind AI proves part of a 1984 math conjecture.",
-      "url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
+      "text": "Anthropic will join the Nasdaq-100 on Dec 21.",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
     },
     {
-      "tag": "Switch 2",
-      "color": "#ff3b30",
-      "text": "Alien Trilogy remaster coming to Switch 2 in 2027.",
-      "url": "https://nintendoeverything.com/alien-trilogy-definitive-edition-announced-for-nintendo-switch-2-and-switch/"
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Report: Tesla and SpaceX merger talks move closer.",
+      "url": "https://www.techrepublic.com/article/news-spacex-tesla-merger-talks-december-2026/"
+    },
+    {
+      "tag": "GTA 6",
+      "color": "#ff4fa3",
+      "text": "Guinness: GTA 6 is the highest-rated game by critics.",
+      "url": "https://vgtimes.com/gaming-news/176673-gta-6-enters-the-guinness-world-records.html"
     }
   ]
 }
