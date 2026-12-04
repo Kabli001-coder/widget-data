@@ -1,35 +1,41 @@
 {
-  "updated": "Dec 4",
+  "updated": "Dec 5",
   "items": [
+    {
+      "tag": "GTA 6",
+      "color": "#ff4fa3",
+      "text": "Rockstar confirms GTA 6 once had three leads; leftover-file claims are a rumor.",
+      "url": "https://vgtimes.com/gaming-news/176698-gta-6s-cut-third-protagonist-is-backed-by-plans-and-leftover-files.html"
+    },
     {
       "tag": "GTA 6 PC",
       "color": "#ff4fa3",
-      "text": "Take-Two takedown notices cite a 'commercial release' of GTA 6 on PC; no date.",
+      "text": "Take-Two notices cite a GTA 6 PC release; no date.",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Monster Hunter Wilds is out on Switch 2 today.",
-      "url": "https://nintendoeverything.com/nintendo-download-december-3-2026-north-america-xenoblade-chronicles-3-nintendo-switch-2-edition-monster-hunter-wilds-rayman-more/"
-    },
-    {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "Anthropic will join the Nasdaq-100 on Dec 21.",
-      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+      "text": "Monster Hunter Wilds is now out on Switch 2.",
+      "url": "https://worthplaying.com/article/2026/12/3/news/151575-nintendo-download-thursday-december-3-2026"
     },
     {
       "tag": "Tech",
       "color": "#5ac8fa",
-      "text": "Report: Tesla and SpaceX merger talks move closer.",
-      "url": "https://www.techrepublic.com/article/news-spacex-tesla-merger-talks-december-2026/"
+      "text": "Report: SK Hynix drops $45B New York chip plant plan.",
+      "url": "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/"
     },
     {
-      "tag": "GTA 6",
-      "color": "#ff4fa3",
-      "text": "Guinness: GTA 6 is the highest-rated game by critics.",
-      "url": "https://vgtimes.com/gaming-news/176673-gta-6-enters-the-guinness-world-records.html"
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "Appeals court revives news sites' suit against OpenAI.",
+      "url": "https://businessupturn.com/usa/business/openai-loses-appeals-court-victory-copyright-lawsuit-by-news-publishers-is-revived/"
+    },
+    {
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Rumor: Apple M7 could arrive in first half of 2027.",
+      "url": "https://macdailynews.com/2026/12/04/apples-m7-chip-could-arrive-on-an-accelerated-six-month-schedule-after-m6-debut/"
     }
   ]
 }
