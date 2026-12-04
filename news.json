@@ -4,38 +4,38 @@
     {
       "tag": "GTA 6 PC",
       "color": "#ff4fa3",
-      "text": "Take-Two legal notices cite a GTA 6 PC \"commercial release\"; no date yet.",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+      "text": "Take-Two's GTA 6 PC takedowns reach about 13,800 GitHub repos; no PC date yet.",
+      "url": "https://kantan.news/news/take-two-expands-copyright-crackdown-approximately-14000-github-repositories-shut-down"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Monster Hunter Wilds lands on Switch 2 today, Dec 4.",
-      "url": "https://mynintendonews.com/2026/12/03/nintendo-download-for-3rd-december-2026/"
-    },
-    {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "The Witcher 4 teased for The Game Awards on Dec 10.",
-      "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week"
+      "text": "Monster Hunter Wilds is out on Switch 2 today.",
+      "url": "https://nintendoeverything.com/nintendo-download-december-3-2026-north-america-xenoblade-chronicles-3-nintendo-switch-2-edition-monster-hunter-wilds-rayman-more/"
     },
     {
       "tag": "Tech",
       "color": "#5ac8fa",
-      "text": "Apple, Google, OpenAI urge post-quantum encryption now.",
-      "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/"
+      "text": "Nvidia CEO tells Senate its chips are being smuggled.",
+      "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
     },
     {
-      "tag": "GTA 6",
-      "color": "#ff4fa3",
-      "text": "Analyst estimate: GTA 6 tops $5B revenue, 76% on PS5.",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/"
+      "tag": "Games",
+      "color": "#34c759",
+      "text": "Dispatch Season 2 confirmed in development; no date.",
+      "url": "https://nintendoeverything.com/dispatch-season-2-announced/"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Google launches Gemini 4 Live real-time voice models.",
-      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+      "text": "DeepMind AI proves part of a 1984 math conjecture.",
+      "url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
+    },
+    {
+      "tag": "Switch 2",
+      "color": "#ff3b30",
+      "text": "Alien Trilogy remaster coming to Switch 2 in 2027.",
+      "url": "https://nintendoeverything.com/alien-trilogy-definitive-edition-announced-for-nintendo-switch-2-and-switch/"
     }
   ]
 }
