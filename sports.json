@@ -1,8 +1,8 @@
 {
   "updated": "Dec 5",
   "deadline": {
-    "gw": 14,
-    "time": "2026-12-05T11:00:00Z"
+    "gw": 15,
+    "time": "2026-12-12T13:30:00Z"
   },
   "liverpool": [
     {
@@ -31,24 +31,25 @@
     }
   ],
   "problems": [
-    "Yalcouye: knee injury, out",
-    "Gross, Tavernier, Mendy: 4 yellows"
+    "Yalcouye: knee, out until mid-Jan",
+    "Mendy: head injury, 75% doubt",
+    "Gross, Tavernier: near suspension"
   ],
   "padel": [
     {
       "comp": "Premier Padel Finals",
       "title": "QF: Coello/Tapia v Navarro",
-      "sub": "+Di Nenno, Thu 10 Dec, after 7 PM"
+      "sub": "+Di Nenno; Thu/Fri 10-11 Dec, TBC"
     },
     {
       "comp": "Premier Padel Finals",
-      "title": "Barcelona Finals: QFs",
-      "sub": "Thu-Fri from 3 PM; semis Sat 1 PM"
+      "title": "Galan/Chingotto v Alfonso",
+      "sub": "+Libaak; QFs Thu-Fri from 3 PM"
     },
     {
-      "comp": "Premier Padel",
-      "title": "Coello/Tapia win Mexico",
-      "sub": "bt Jofre/Esbri 6-2 4-6 6-3, final"
+      "comp": "Premier Padel Finals",
+      "title": "Barcelona Finals: semis",
+      "sub": "Sat 12 Dec 1 PM; final Sun 1 PM"
     }
   ],
   "big": [
