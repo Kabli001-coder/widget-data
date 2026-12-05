@@ -2,40 +2,40 @@
   "updated": "Dec 5",
   "items": [
     {
-      "tag": "GTA 6",
-      "color": "#ff4fa3",
-      "text": "The Game Awards will stage a live 'Music of Grand Theft Auto VI' set on Dec 10.",
-      "url": "https://vgtimes.com/gaming-news/176787-gta-6-music-gets-a-live-performance-at-the-game-awards-2026.html"
-    },
-    {
       "tag": "GTA 6 PC",
       "color": "#ff4fa3",
-      "text": "Unofficial PC build: ~30 FPS on RTX 5080; no PC date.",
-      "url": "https://vgtimes.com/gaming-news/176789-unofficial-gta-6-pc-build-hits-30-fps-on-an-rtx-5080-at-1440p.html"
+      "text": "Take-Two takedowns of fan PC ports cite its own 'commercial release'; no date.",
+      "url": "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html"
+    },
+    {
+      "tag": "GTA 6",
+      "color": "#ff4fa3",
+      "text": "Game Awards to stage live GTA 6 music set on Dec 10.",
+      "url": "https://vgtimes.com/gaming-news/176787-gta-6-music-gets-a-live-performance-at-the-game-awards-2026.html"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Monster Hunter Wilds is now out on Switch 2.",
-      "url": "https://www.gamespress.com/en-US/Monster-Hunter-Wilds-Launches-for-Nintendo-Switch-2-Today"
-    },
-    {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "TSMC breaks ground on 5th Arizona fab, adds $100B.",
-      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+      "text": "Xenoblade 3 Switch 2 Edition out; first impressions in.",
+      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Amazon to buy Decart AI chip software; reported $7.5B.",
-      "url": "https://www.geekwire.com/2026/amazon-is-buying-decarts-ai-chip-software-for-a-reported-7-5b-and-bringing-its-founders-aboard/"
+      "text": "WSJ: OpenAI revenue ~20% under target; Nasdaq -2.4%.",
+      "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
+    },
+    {
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "Cognition raises $3B at a $78B valuation.",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-5-2026-cognition-hits-78b-openai-courts-california-mistral-models-car-4cl4"
     },
     {
       "tag": "Tech",
       "color": "#5ac8fa",
-      "text": "Report: Samsung nears $15B deal for cooler Modexus.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+      "text": "Nvidia delays filing, flags 2 material weaknesses.",
+      "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
     }
   ]
 }
