@@ -1,16 +1,10 @@
 {
-  "updated": "Dec 5",
+  "updated": "Dec 6",
   "deadline": {
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
   },
   "liverpool": [
-    {
-      "opp": "Chelsea",
-      "venue": "A",
-      "comp": "PL",
-      "time": "2026-12-05T12:30:00Z"
-    },
     {
       "opp": "Porto",
       "venue": "H",
@@ -28,6 +22,12 @@
       "venue": "H",
       "comp": "EFL",
       "time": "2026-12-16T20:00:00Z"
+    },
+    {
+      "opp": "Tottenham",
+      "venue": "H",
+      "comp": "PL",
+      "time": "2026-12-19T17:30:00Z"
     }
   ],
   "problems": [
@@ -39,12 +39,12 @@
     {
       "comp": "Premier Padel Finals",
       "title": "QF: Coello/Tapia v Navarro",
-      "sub": "+Di Nenno; Thu/Fri 10-11 Dec, TBC"
+      "sub": "+Di Nenno; Thu 10 Dec, after 7 PM"
     },
     {
       "comp": "Premier Padel Finals",
       "title": "Galan/Chingotto v Alfonso",
-      "sub": "+Libaak; QFs Thu-Fri from 3 PM"
+      "sub": "+Libaak; Fri 11 Dec, time TBC"
     },
     {
       "comp": "Premier Padel Finals",
