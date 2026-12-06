@@ -2,10 +2,16 @@
   "updated": "Dec 6",
   "items": [
     {
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "OpenAI and Anthropic confirm their AI models found flaws in web encryption.",
+      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+    },
+    {
       "tag": "GTA 6 PC",
       "color": "#ff4fa3",
-      "text": "Take-Two takedowns of fan PC ports cite its own 'commercial release'; no date.",
-      "url": "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html"
+      "text": "Take-Two takedown notices hint at PC release; no date.",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
     },
     {
       "tag": "Switch 2",
@@ -14,22 +20,22 @@
       "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in"
     },
     {
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Transcript of Nvidia CEO Huang's 11-hour hearing out.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript"
+    },
+    {
+      "tag": "Games",
+      "color": "#34c759",
+      "text": "Schreier has heard of no 'huge' Game Awards surprises.",
+      "url": "https://mynintendonews.com/2026/12/05/jason-schreier-hasnt-heard-of-huge-surprise-announcements-at-the-game-awards-2026/"
+    },
+    {
       "tag": "AI",
       "color": "#7aa2ff",
       "text": "Cognition raises over $3B at a $78B valuation.",
       "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"
-    },
-    {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "Nvidia seen delaying SEC filing; shares fall over 6%.",
-      "url": "https://www.moneycontrol.com/news/business/nvidia-shares-slide-over-6-as-ai-chip-giant-is-expected-to-delay-quarterly-sec-filing-14096436.html"
-    },
-    {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "TSMC pledges another $100B for US chip production.",
-      "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion"
     }
   ]
 }
