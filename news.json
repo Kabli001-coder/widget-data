@@ -2,16 +2,16 @@
   "updated": "Dec 6",
   "items": [
     {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "Chrome to distrust P-256 certificate keys from March 15 after NSA AI warning.",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Apple has discussed building an App Store for AI agents, Bloomberg reports.",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
     },
     {
-      "tag": "GTA 6 PC",
+      "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Take-Two takedown notices hint at PC release; no date.",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+      "text": "Up for 8 Game Awards incl. Game of the Year on Dec 10.",
+      "url": "https://gamerant.com/gta-6-game-awards-december-10-2026/"
     },
     {
       "tag": "Switch 2",
@@ -20,10 +20,10 @@
       "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-6-2026/"
     },
     {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "FBI: hackers use AI agents to automate attacks on US.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Chrome to distrust P-256 CA keys from March 15.",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
     },
     {
       "tag": "Tech",
@@ -32,10 +32,10 @@
       "url": "https://dealroom.co/news/179052-tsmc-adds-another-100b-to-its-arizona-chip-campus-lifting-planned-us-inv/"
     },
     {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Schreier has heard of no 'huge' Game Awards surprises.",
-      "url": "https://mynintendonews.com/2026/12/05/jason-schreier-hasnt-heard-of-huge-surprise-announcements-at-the-game-awards-2026/"
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "FBI: hackers use AI agents to automate attacks on US.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
     }
   ]
 }
