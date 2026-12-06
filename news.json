@@ -2,10 +2,10 @@
   "updated": "Dec 6",
   "items": [
     {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "OpenAI and Anthropic confirm their AI models found flaws in web encryption.",
-      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+      "tag": "Tech",
+      "color": "#5ac8fa",
+      "text": "Chrome to distrust P-256 certificate keys from March 15 after NSA AI warning.",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
     },
     {
       "tag": "GTA 6 PC",
@@ -16,26 +16,26 @@
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Xenoblade Chronicles 3 Switch 2 Edition impressions in.",
-      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in"
+      "text": "Monster Hunter Wilds debuts at #2 on Switch 2 eShop.",
+      "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-6-2026/"
+    },
+    {
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "FBI: hackers use AI agents to automate attacks on US.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
     },
     {
       "tag": "Tech",
       "color": "#5ac8fa",
-      "text": "Transcript of Nvidia CEO Huang's 11-hour hearing out.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript"
+      "text": "TSMC adds another $100B to its Arizona chip campus.",
+      "url": "https://dealroom.co/news/179052-tsmc-adds-another-100b-to-its-arizona-chip-campus-lifting-planned-us-inv/"
     },
     {
       "tag": "Games",
       "color": "#34c759",
       "text": "Schreier has heard of no 'huge' Game Awards surprises.",
       "url": "https://mynintendonews.com/2026/12/05/jason-schreier-hasnt-heard-of-huge-surprise-announcements-at-the-game-awards-2026/"
-    },
-    {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "Cognition raises over $3B at a $78B valuation.",
-      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"
     }
   ]
 }
