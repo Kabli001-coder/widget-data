@@ -1,41 +1,41 @@
 {
-  "updated": "Dec 7",
+  "updated": "Dec 8",
   "items": [
     {
       "tag": "Apple",
       "color": "#c7c7cc",
       "text": "Report: Apple has discussed an App Store just for AI agents, Gurman says.",
-      "url": "https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388"
+      "url": "https://macdailynews.com/2026/12/07/apple-weighs-app-store-for-ai-agents-to-protect-core-business-while-debating-ios-reinvention"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Rumor: Monday patch still unconfirmed by Rockstar.",
-      "url": "https://www.playstationinfo.de/en/2026/12/07/gta-6-is-the-next-update-coming-today-rockstar-could-continue-its-previous-release-rhythm/"
+      "text": "Rockstar explains animating GTA 6's body types.",
+      "url": "https://vgtimes.com/gaming-news/176958-gta-6s-wider-range-of-body-types-forced-rockstar-to-rethink-animation.html"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
       "text": "Switch 2 Sports Resort bundle $30 off Dec 13-19.",
-      "url": "https://nintendoeverything.com/nintendo-announces-sale-on-switch-sports-resort-switch-2-bundle-20-off-select-switch-1-and-2-games"
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us"
     },
     {
       "tag": "Games",
       "color": "#34c759",
-      "text": "Game Awards: Greg Miller teases one big reveal.",
-      "url": "https://thegamer.com/the-game-awards-2026-at-least-one-major-reveal-insider-says"
+      "text": "Rumor: Capcom plans extra Game Awards surprises.",
+      "url": "https://www.notebookcheck.net/Capcom-may-show-Resident-Evil-Requiem-DLC-Code-Veronica-and-another-game-at-TGA.1470980.0.html"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Appeals court revives publishers' claim against OpenAI.",
-      "url": "https://aitoolsrecap.com/Blog/ai-news-december-07-2026"
+      "text": "WSJ: OpenAI revenue flat at $50B, 20% under plan.",
+      "url": "https://worldattention.com/daily-briefing/2026-12-07"
     },
     {
       "tag": "Tech",
       "color": "#5ac8fa",
-      "text": "Meta removed 1.5M under-16 accounts in Australia.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says"
+      "text": "Report: Chrome to drop P-256 certs Mar 15, 2027.",
+      "url": "https://worldattention.com/daily-briefing/2026-12-07"
     }
   ]
 }
