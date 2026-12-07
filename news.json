@@ -2,40 +2,40 @@
   "updated": "Dec 7",
   "items": [
     {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "OpenAI and Anthropic say their AI found the crypto flaws behind an NSA warning.",
-      "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement"
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Report: Apple has discussed an App Store just for AI agents, Gurman says.",
+      "url": "https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Game Awards Dec 10: 8 nods and a live music segment.",
-      "url": "https://happygamer.com/gta-6-game-awards-music-performance-191984/"
+      "text": "Rumor: next patch may land today; Rockstar silent.",
+      "url": "https://stupiddope.com/2026/12/gta-vi-next-patch-december-7-why-the-monday-date-is-unconfirmed/"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Kirby and the World Beyond pre-orders open, out Mar 4.",
-      "url": "https://nintendoeverything.com/nintendo-pre-order-updates-december-6-2026"
+      "text": "Monster Hunter Wilds debuts at No. 2 on eShop chart.",
+      "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-6-2026/"
+    },
+    {
+      "tag": "Games",
+      "color": "#34c759",
+      "text": "Game Awards: Greg Miller teases one big reveal.",
+      "url": "https://thegamer.com/the-game-awards-2026-at-least-one-major-reveal-insider-says"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "OpenAI claims its AI disproved 4D Poincare conjecture.",
-      "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-6-december-2026"
+      "text": "OpenAI, Anthropic AI found flaws in web cryptography.",
+      "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement"
     },
     {
       "tag": "Tech",
       "color": "#5ac8fa",
-      "text": "YouTube drops fully AI-made music from sub payouts.",
-      "url": "https://ai.info/news/youtube-ai-music-subscription-payouts-voice-detection"
-    },
-    {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "DOJ: no evidence of a crime by Nvidia or Huang so far.",
-      "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week"
+      "text": "Meta removed 1.5M under-16 accounts in Australia.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says"
     }
   ]
 }
