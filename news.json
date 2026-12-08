@@ -4,20 +4,20 @@
     {
       "tag": "Tech",
       "color": "#5ac8fa",
-      "text": "Nvidia's top lawyer contradicts Huang on export compliance in House transcript.",
-      "url": "https://thenationalnews.com/future/technology/2026/12/08/teter-transcript-testimony-nvidia"
+      "text": "Tesla and SpaceX end merger talks over valuation; Tesla stock falls 11.5%.",
+      "url": "https://ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Fan-made GTA 6 PC port hits 30-50 FPS at 4K; unofficial",
-      "url": "https://vgtimes.com/gaming-news/176962-gta-vi-fan-build-reportedly-hits-40-50-fps-at-4k-with-ray-tracing.html"
+      "text": "Rumor: snow, radio ad hint at GTA 6 Christmas event",
+      "url": "https://www.numerama.com/pop-culture/2395243-gta-6-prepare-peut-etre-une-surprise-pour-noel-et-des-joueurs-ont-deja-trouve-des-indices.html"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Switch 2 Sports Resort bundle $30 off Dec 13-19.",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us"
+      "text": "Fire Emblem Fortune's Weave DLC Wave 2 lands Dec 16.",
+      "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week"
     },
     {
       "tag": "Games",
@@ -26,16 +26,16 @@
       "url": "https://vgtimes.com/news/177084-gta-6-pragmata-and-resident-evil-requiem-make-the-game-awards-2026-players-voice-final-five.html"
     },
     {
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "Microsoft, Nvidia, OpenAI form AI agent data group.",
+      "url": "https://bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+    },
+    {
       "tag": "Apple",
       "color": "#c7c7cc",
       "text": "Report: Apple weighs an App Store for AI agents.",
       "url": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report"
-    },
-    {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "OpenAI asks court to toss Tumbler Ridge lawsuits.",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
     }
   ]
 }
