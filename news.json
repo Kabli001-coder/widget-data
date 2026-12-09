@@ -4,38 +4,38 @@
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "GTA 6 now streams on select Samsung TVs via Xbox Cloud, no console needed.",
-      "url": "https://vgtimes.com/gaming-news/177230-gta-6-is-now-playable-on-samsung-smart-tvs-without-an-xbox-console.html"
+      "text": "GTA 6 patch 1.003.001 is out on PS5 and Xbox, fixing three story missions.",
+      "url": "https://vgtimes.com/gaming-news/177164-gta-6-update-hits-xbox-first-as-ps5-rollout-is-expected-to-follow.html"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Rumor: insider says PC release could beat 2027",
-      "url": "https://vgtimes.com/gaming-news/177180-gta-6-on-pc-could-arrive-earlier-after-a-possible-2027-delay.html"
+      "text": "Rumor: Rockstar test apps on SteamDB, no PC confirmed",
+      "url": "https://vgtimes.com/gaming-news/177284-steam-entries-spark-gta-6-pc-and-gta-4-remaster-rumors-but-confirm-nothing.html"
     },
     {
-      "tag": "GTA 6",
-      "color": "#ff4fa3",
-      "text": "Leads BAFTA 2027 longlist with 12 nominations",
-      "url": "https://gamingroute.com/gaming-news-today-december-8-2026/"
-    },
-    {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Report: Sony sets Dec 1, 2027 cutoff for PS disc orders",
-      "url": "https://www.player.one/playstation-physical-disc-production-end-date-reportedly-revealed-new-memo-164757"
-    },
-    {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "US charges CEO over Nvidia chip diversion to China",
-      "url": "https://bytebrief.ai/brief/2026-12-09"
+      "tag": "Switch 2",
+      "color": "#ff3b30",
+      "text": "Report: Nintendo built its own upscaler, called NDSR",
+      "url": "https://nintendoeverything.com/new-report-reveals-nintendo-has-made-its-own-upscaler-for-switch-2-games-known-as-ndsr/"
     },
     {
       "tag": "Games",
       "color": "#34c759",
-      "text": "The Game Awards 2026 airs Thursday, Dec 10",
-      "url": "https://gamingtrend.com/news/tune-in-to-the-game-awards-2026-on-december-10th/"
+      "text": "Game Awards air Thu 8pm ET; GTA 6 has 9 nominations",
+      "url": "https://gamesradar.com/games/events-conferences/how-to-watch-the-game-awards-2026-and-what-were-expecting-including-the-witcher-4-and-resident-evil-veronica"
+    },
+    {
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Report: robotic HomeView with arm could launch in 2027",
+      "url": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"
+    },
+    {
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "Google launches Nano Banana 3 image model",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
     }
   ]
 }
