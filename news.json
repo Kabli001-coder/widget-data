@@ -1,11 +1,11 @@
 {
-  "updated": "Dec 9",
+  "updated": "Dec 10",
   "items": [
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "GTA 6 patch 1.003.001 is out on PS5 and Xbox, fixing three story missions.",
-      "url": "https://vgtimes.com/gaming-news/177164-gta-6-update-hits-xbox-first-as-ps5-rollout-is-expected-to-follow.html"
+      "text": "GTA 6 now streams on 2021+ Samsung TVs via Xbox Cloud Gaming, no console needed.",
+      "url": "https://gamerant.com/gta-6-playable-samsung-smart-tvs-without-console/"
     },
     {
       "tag": "GTA 6",
@@ -26,16 +26,16 @@
       "url": "https://gamesradar.com/games/events-conferences/how-to-watch-the-game-awards-2026-and-what-were-expecting-including-the-witcher-4-and-resident-evil-veronica"
     },
     {
-      "tag": "Apple",
-      "color": "#c7c7cc",
-      "text": "Report: robotic HomeView with arm could launch in 2027",
-      "url": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "NYT sues SpaceX, says Grok copies its news in real time",
+      "url": "https://www.techtimes.com/articles/332376/20261209/new-york-times-sues-spacex-claims-grok-ai-steals-news-content-real-time.htm"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Google launches Nano Banana 3 image model",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      "text": "Anthropic bars Claude from encryption-breaking research",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
     }
   ]
 }
