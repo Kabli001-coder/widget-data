@@ -55,17 +55,17 @@
   "big": [
     {
       "comp": "Champions League",
-      "title": "Barcelona v Manchester City",
-      "sub": "Tue 8 Dec, 11:00 PM",
-      "time": "2026-12-08T20:00:00Z",
-      "league": "uefa.champions"
-    },
-    {
-      "comp": "Champions League",
       "title": "Arsenal v Real Madrid",
       "sub": "Wed 9 Dec, 11:00 PM",
       "time": "2026-12-09T20:00:00Z",
       "league": "uefa.champions"
+    },
+    {
+      "comp": "Premier League",
+      "title": "Manchester City v Chelsea",
+      "sub": "Sat 12 Dec, 8:30 PM",
+      "time": "2026-12-12T17:30:00Z",
+      "league": "eng.1"
     }
   ]
 }
