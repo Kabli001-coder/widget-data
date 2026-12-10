@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 10",
+  "updated": "Dec 11",
   "deadline": {
     "gw": 15,
     "time": "2026-12-12T13:30:00Z"
@@ -38,18 +38,18 @@
   "padel": [
     {
       "comp": "Premier Padel Finals",
-      "title": "QF: Coello/Tapia v Navarro",
-      "sub": "+Di Nenno; Thu 10 Dec, about 9 PM"
+      "title": "Coello/Tapia v Stupa/Sanz",
+      "sub": "Semi-final, Sat 12 Dec, time TBC"
     },
     {
       "comp": "Premier Padel Finals",
       "title": "Galan/Chingotto v Alfonso",
-      "sub": "+Libaak; Fri 11 Dec, about 9 PM"
+      "sub": "+Libaak; QF Fri 11 Dec, about 9 PM"
     },
     {
       "comp": "Premier Padel Finals",
-      "title": "Barcelona Finals: semis",
-      "sub": "Semis Sat, finals Sun, from 1 PM"
+      "title": "QF: Coello/Tapia won 6-1 6-2",
+      "sub": "bt Navarro/Di Nenno, Thu 10 Dec"
     }
   ],
   "big": [
