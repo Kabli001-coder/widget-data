@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 10",
+  "updated": "Dec 11",
   "items": [
     {
       "tag": "GTA 6",
@@ -10,14 +10,14 @@
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "PC rumor cools: Steam test apps trace to old GTA 5",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/"
+      "text": "Analyst estimate: GTA 6 nears 60M copies sold",
+      "url": "https://leonidanow.com/news/gta-6-nears-60-million-sales/"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Switch 2 took 45% of US Black Friday hardware sales",
-      "url": "https://nintendoeverything.com/nintendo-switch-2-accounted-for-45-of-2026-black-friday-hardware-sales-in-the-u-s-big-increase-from-2025/"
+      "text": "Switch 2 firmware 23.6.0 is out: general fixes only",
+      "url": "https://gamerant.com/nintendo-switch-switch-2-updates-december-2026/"
     },
     {
       "tag": "Games",
@@ -34,8 +34,8 @@
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Google launches 'minis' AI agent; Muse hits Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
+      "text": "Google rolls Gemini agents into Workspace apps",
+      "url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent"
     }
   ]
 }
