@@ -1,11 +1,17 @@
 {
-  "updated": "Dec 11",
+  "updated": "Dec 12",
   "items": [
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
       "text": "GTA 6 wins Game of the Year at The Game Awards, taking 8 awards in total",
       "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
+    },
+    {
+      "tag": "Switch 2",
+      "color": "#ff3b30",
+      "text": "Spyro: A Realm Beyond hits Switch 2 on Apr 2, 2027",
+      "url": "https://mynintendonews.com/2026/12/11/spyro-a-realm-beyond-launches-april-2027-for-nintendo-switch-2/"
     },
     {
       "tag": "Switch 2",
@@ -20,22 +26,16 @@
       "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
     },
     {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "KOTOR Remake due 2027; RE Code Veronica fall 2027",
-      "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
-    },
-    {
       "tag": "Apple",
       "color": "#c7c7cc",
-      "text": "HomeView 27.3 adds ChatGPT, Gemini and Claude chats",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      "text": "Rumor: Apple plans up to 8 new iPhones in 2027",
+      "url": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Nvidia to keep ownership of AI chips to curb diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      "text": "OpenAI sets up first China subsidiary in Shanghai",
+      "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
     }
   ]
 }
