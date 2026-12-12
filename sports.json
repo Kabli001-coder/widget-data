@@ -1,16 +1,10 @@
 {
-  "updated": "Dec 12",
+  "updated": "Dec 13",
   "deadline": {
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
   },
   "liverpool": [
-    {
-      "opp": "Leeds",
-      "venue": "H",
-      "comp": "PL",
-      "time": "2026-12-12T15:00:00Z"
-    },
     {
       "opp": "Bournemouth",
       "venue": "H",
@@ -28,6 +22,12 @@
       "venue": "A",
       "comp": "PL",
       "time": "2026-12-26T17:30:00Z"
+    },
+    {
+      "opp": "Aston Villa",
+      "venue": "A",
+      "comp": "PL",
+      "time": "2026-12-30T20:15:00Z"
     }
   ],
   "problems": [
@@ -38,18 +38,18 @@
   "padel": [
     {
       "comp": "Premier Padel Finals",
-      "title": "Coello/Tapia into the final",
-      "sub": "bt Stupa/Sanz 7-5 3-6 7-5, Sat"
+      "title": "Final: Coello/Tapia v Lebron",
+      "sub": "+Augsburger; Sun, about 8:00 PM"
     },
     {
       "comp": "Premier Padel Finals",
-      "title": "Galan/Chingotto v Lebron",
-      "sub": "+Augsburger; SF Sat, about 8 PM"
+      "title": "Lebron/Augsburger bt Galan",
+      "sub": "+Chingotto 4-6 6-4 6-2, SF Sat"
     },
     {
       "comp": "Premier Padel Finals",
-      "title": "Men's final: Sun 13 Dec",
-      "sub": "Not before 6:00 PM"
+      "title": "Coello/Tapia bt Stupa/Sanz",
+      "sub": "7-5 3-6 7-5, SF Sat"
     }
   ],
   "big": [
