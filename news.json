@@ -8,16 +8,22 @@
       "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
     },
     {
-      "tag": "Switch 2",
-      "color": "#ff3b30",
-      "text": "Spyro: A Realm Beyond hits Switch 2 on Apr 2, 2027",
-      "url": "https://mynintendonews.com/2026/12/11/spyro-a-realm-beyond-launches-april-2027-for-nintendo-switch-2/"
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "OpenAI launches GPT-6.3 Astra with 24-hour mode",
+      "url": "https://aiweekly.co/alerts/openai-ships-gpt-63-astra-with-audio-video-and-24-hour-mode"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
       "text": "Duskbloods Switch 2 console: Mar 18, 62,980 yen (JP)",
       "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261211.html"
+    },
+    {
+      "tag": "Switch 2",
+      "color": "#ff3b30",
+      "text": "Spyro: A Realm Beyond hits Switch 2 on Apr 2, 2027",
+      "url": "https://mynintendonews.com/2026/12/11/spyro-a-realm-beyond-launches-april-2027-for-nintendo-switch-2/"
     },
     {
       "tag": "Games",
@@ -30,12 +36,6 @@
       "color": "#c7c7cc",
       "text": "Rumor: Apple plans up to 8 new iPhones in 2027",
       "url": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming"
-    },
-    {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "OpenAI sets up first China subsidiary in Shanghai",
-      "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
     }
   ]
 }
