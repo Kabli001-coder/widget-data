@@ -2,40 +2,40 @@
   "updated": "Dec 13",
   "items": [
     {
-      "tag": "GTA 6",
-      "color": "#ff4fa3",
-      "text": "GTA 6 wins Game of the Year at The Game Awards, taking 8 awards in total",
-      "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
-    },
-    {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "OpenAI launches GPT-6.3 Astra with 24-hour mode",
-      "url": "https://aiweekly.co/alerts/openai-ships-gpt-63-astra-with-audio-video-and-24-hour-mode"
+      "text": "OpenAI releases GPT-6.3 Astra, a new flagship with a 24-hour reasoning mode",
+      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+    },
+    {
+      "tag": "GTA 6",
+      "color": "#ff4fa3",
+      "text": "Rumor: PC still eyed for early 2027; no TGA reveal",
+      "url": "https://vgtimes.com/gaming-news/177640-gta-6-pc-players-came-away-empty-handed-from-the-game-awards-but-the-early-2027-release-rumor-isnt-dead-yet.html"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "US Switch 2 Sports Resort bundle $499.99, Dec 13-19",
+      "text": "Layton debuts at No. 2 on Switch 2 eShop chart",
+      "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-13-2026/"
+    },
+    {
+      "tag": "Games",
+      "color": "#34c759",
+      "text": "Forza Horizon 6: Racers Paradise dated Jan 21, 2027",
+      "url": "https://gamingroute.com/forza-horizon-6-racers-paradise/"
+    },
+    {
+      "tag": "Switch 2",
+      "color": "#ff3b30",
+      "text": "US Sports Resort bundle now $499.99 through Dec 19",
       "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us"
-    },
-    {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "007 First Light tops 5M sales, free DLC announced",
-      "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
-    },
-    {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Injustice 3 roster revealed; Switch 2 launch Apr 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
     },
     {
       "tag": "Tech",
       "color": "#5ac8fa",
-      "text": "Huawei: Ascend AI chip shipments topped 1M in 2026",
-      "url": "https://www.techmeme.com/261212/p3"
+      "text": "Trump AI cyber memo: agencies must list web systems",
+      "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
     }
   ]
 }
