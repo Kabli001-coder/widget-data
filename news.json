@@ -1,41 +1,41 @@
 {
-  "updated": "Dec 13",
+  "updated": "Dec 14",
   "items": [
     {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "OpenAI releases GPT-6.3 Astra, a new flagship with a 24-hour reasoning mode",
-      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Gurman: Apple plans M7 MacBook Pros, M6 Air and a new MacBook Neo for 2027",
+      "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Rumor: PC still eyed for early 2027; no TGA reveal",
+      "text": "No PC or Switch 2 news; early-2027 PC rumor stands",
       "url": "https://vgtimes.com/gaming-news/177640-gta-6-pc-players-came-away-empty-handed-from-the-game-awards-but-the-early-2027-release-rumor-isnt-dead-yet.html"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Layton debuts at No. 2 on Switch 2 eShop chart",
-      "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-13-2026/"
+      "text": "Nintendo holiday sale: $20 off select games to Dec 19",
+      "url": "https://nintendowire.com/news/2026/12/13/nintendo-holiday-sale-offers-20-off-select-switch-2-and-switch-games-from-december-13-to-19/"
     },
     {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Forza Horizon 6: Racers Paradise dated Jan 21, 2027",
-      "url": "https://gamingroute.com/forza-horizon-6-racers-paradise/"
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "OpenAI posts claimed Riemann, abc proofs; unverified",
+      "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
     },
     {
-      "tag": "Switch 2",
-      "color": "#ff3b30",
-      "text": "US Sports Resort bundle now $499.99 through Dec 19",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us"
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "DeepMind releases AlphaFold Kinome kinase predictions",
+      "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
     },
     {
-      "tag": "Tech",
-      "color": "#5ac8fa",
-      "text": "Trump AI cyber memo: agencies must list web systems",
-      "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Report: iPhone 18, 18e, new iPad and Macs due by March",
+      "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
     }
   ]
 }
