@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 13",
+  "updated": "Dec 14",
   "deadline": {
     "gw": 16,
     "time": "2026-12-19T11:00:00Z"
@@ -31,41 +31,40 @@
     }
   ],
   "problems": [
-    "Virgil: knee, missed Leeds game",
+    "Virgil: knee doubt, 75% for GW16",
     "King, Yalcouye: out until mid-Jan",
     "Gross, Tavernier, Mendy: 4 yellows"
   ],
   "padel": [
     {
       "comp": "Premier Padel Finals",
-      "title": "Final: Coello/Tapia v Lebron",
-      "sub": "+Augsburger; Sun, about 8:30 PM"
+      "title": "Lebron/Augsburger win Finals",
+      "sub": "bt Coello/Tapia 7-5 6-7 7-6"
     },
     {
       "comp": "Premier Padel Finals",
-      "title": "Lebron/Augsburger bt Galan",
-      "sub": "+Chingotto 4-6 6-4 6-2, SF Sat"
+      "title": "Josemaria/Gonzalez win title",
+      "sub": "Women's Finals champions, Sun"
     },
     {
       "comp": "Premier Padel Finals",
-      "title": "Coello/Tapia bt Stupa/Sanz",
-      "sub": "7-5 3-6 7-5, SF Sat"
+      "title": "Galan/Chingotto take third",
+      "sub": "bt Stupaczuk/Sanz 7-5 6-4"
     }
   ],
   "big": [
-    {
-      "comp": "Serie A",
-      "title": "Lazio v Roma",
-      "sub": "Sun 13 Dec, 2:30 PM",
-      "time": "2026-12-13T11:30:00Z",
-      "league": "ita.1"
-    },
     {
       "comp": "Serie A",
       "title": "Napoli v AC Milan",
       "sub": "Sun 13 Dec, 10:45 PM",
       "time": "2026-12-13T19:45:00Z",
       "league": "ita.1"
+    },
+    {
+      "comp": "Intercontinental Cup",
+      "title": "PSG v Mamelodi Sundowns",
+      "sub": "Wed 16 Dec, 7:00 PM",
+      "time": "2026-12-16T16:00:00Z"
     }
   ]
 }
