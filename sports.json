@@ -31,7 +31,7 @@
     }
   ],
   "problems": [
-    "Virgil: knee doubt, 75% for GW16",
+    "Virgil: knee, day to day for GW16",
     "King, Yalcouye: out until mid-Jan",
     "Gross, Tavernier, Mendy: 4 yellows"
   ],
@@ -54,17 +54,17 @@
   ],
   "big": [
     {
-      "comp": "Serie A",
-      "title": "Napoli v AC Milan",
-      "sub": "Sun 13 Dec, 10:45 PM",
-      "time": "2026-12-13T19:45:00Z",
-      "league": "ita.1"
-    },
-    {
       "comp": "Intercontinental Cup",
       "title": "PSG v Mamelodi Sundowns",
       "sub": "Wed 16 Dec, 7:00 PM",
       "time": "2026-12-16T16:00:00Z"
+    },
+    {
+      "comp": "Premier League",
+      "title": "Arsenal v Manchester United",
+      "sub": "Sun 20 Dec, 7:30 PM",
+      "time": "2026-12-20T16:30:00Z",
+      "league": "eng.1"
     }
   ]
 }
