@@ -4,38 +4,38 @@
     {
       "tag": "Apple",
       "color": "#c7c7cc",
-      "text": "Gurman: Apple's 2027 plans include iPhone 20, smart glasses, camera AirPods",
-      "url": "https://www.business-standard.com/technology/tech-news/apple-s-2027-roadmap-iphone-20-ai-smart-glasses-airpods-with-cameras-126121400341_1.html"
+      "text": "Gurman: Apple plans 4 AI devices in 2027; smart glasses expected at WWDC",
+      "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "No PC or Switch 2 news; Q1 2027 PC rumor unconfirmed",
-      "url": "https://www.gtaboom.com/is-gta-6-on-pc-confirmed-for-q1-2027-whats-confirmed-whats-reported-and-whats-still-missing-373e"
+      "text": "Take-Two targets fan PC port LARP; no official PC date",
+      "url": "https://vgtimes.com/gaming-news/177697-take-two-targets-larpcity-an-unofficial-grand-theft-auto-vi-pc-port.html"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Simpsons Hit & Run remaster set for summer 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
+      "text": "Holiday sale: Switch 2 Sports Resort bundle $499",
+      "url": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/"
     },
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "OpenAI posts claimed Riemann, abc proofs; unverified",
-      "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
-    },
-    {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Koei Tecmo announces Romance of the Three Kingdoms XV",
-      "url": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
+      "text": "Gurman: Apple to upgrade its AI servers in 2027",
+      "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Nintendo holiday sale: $20 off select games to Dec 19",
-      "url": "https://nintendowire.com/news/2026/12/13/nintendo-holiday-sale-offers-20-off-select-switch-2-and-switch-games-from-december-13-to-19/"
+      "text": "Lake launches on Switch 2 today with Christmas DLC",
+      "url": "https://nintendoeverything.com/lake-getting-a-nintendo-switch-2-version/"
+    },
+    {
+      "tag": "Games",
+      "color": "#34c759",
+      "text": "Simpsons Hit & Run remaster set for summer 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
     }
   ]
 }
