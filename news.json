@@ -4,20 +4,20 @@
     {
       "tag": "Apple",
       "color": "#c7c7cc",
-      "text": "Gurman: Apple plans M7 MacBook Pros, M6 Air and a new MacBook Neo for 2027",
-      "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/"
+      "text": "Gurman: Apple's 2027 plans include iPhone 20, smart glasses, camera AirPods",
+      "url": "https://www.business-standard.com/technology/tech-news/apple-s-2027-roadmap-iphone-20-ai-smart-glasses-airpods-with-cameras-126121400341_1.html"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "No PC or Switch 2 news; early-2027 PC rumor stands",
-      "url": "https://vgtimes.com/gaming-news/177640-gta-6-pc-players-came-away-empty-handed-from-the-game-awards-but-the-early-2027-release-rumor-isnt-dead-yet.html"
+      "text": "No PC or Switch 2 news; Q1 2027 PC rumor unconfirmed",
+      "url": "https://www.gtaboom.com/is-gta-6-on-pc-confirmed-for-q1-2027-whats-confirmed-whats-reported-and-whats-still-missing-373e"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Nintendo holiday sale: $20 off select games to Dec 19",
-      "url": "https://nintendowire.com/news/2026/12/13/nintendo-holiday-sale-offers-20-off-select-switch-2-and-switch-games-from-december-13-to-19/"
+      "text": "Simpsons Hit & Run remaster set for summer 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
     },
     {
       "tag": "AI",
@@ -26,16 +26,16 @@
       "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
     },
     {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "DeepMind releases AlphaFold Kinome kinase predictions",
-      "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+      "tag": "Games",
+      "color": "#34c759",
+      "text": "Koei Tecmo announces Romance of the Three Kingdoms XV",
+      "url": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
     },
     {
-      "tag": "Apple",
-      "color": "#c7c7cc",
-      "text": "Report: iPhone 18, 18e, new iPad and Macs due by March",
-      "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+      "tag": "Switch 2",
+      "color": "#ff3b30",
+      "text": "Nintendo holiday sale: $20 off select games to Dec 19",
+      "url": "https://nintendowire.com/news/2026/12/13/nintendo-holiday-sale-offers-20-off-select-switch-2-and-switch-games-from-december-13-to-19/"
     }
   ]
 }
