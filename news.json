@@ -1,41 +1,35 @@
 {
-  "updated": "Dec 14",
+  "updated": "Dec 15",
   "items": [
     {
-      "tag": "Apple",
-      "color": "#c7c7cc",
-      "text": "Gurman: Apple plans 4 AI devices in 2027; smart glasses expected at WWDC",
-      "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/"
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "Google launches Gemini agent that shops, calls and books for you; US first",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
     },
     {
       "tag": "GTA 6",
       "color": "#ff4fa3",
-      "text": "Take-Two targets fan PC port LARP; no official PC date",
-      "url": "https://vgtimes.com/gaming-news/177697-take-two-targets-larpcity-an-unofficial-grand-theft-auto-vi-pc-port.html"
+      "text": "Report: PC version due Q1 2027; nothing official yet",
+      "url": "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release"
+    },
+    {
+      "tag": "Apple",
+      "color": "#c7c7cc",
+      "text": "Gurman: Apple plans 4 AI devices in 2027",
+      "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/"
+    },
+    {
+      "tag": "Nintendo",
+      "color": "#ff3b30",
+      "text": "Report: Nintendo to curb eShop shovelware from Jan 6",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop"
     },
     {
       "tag": "Switch 2",
       "color": "#ff3b30",
-      "text": "Holiday sale: Switch 2 Sports Resort bundle $499",
-      "url": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/"
-    },
-    {
-      "tag": "AI",
-      "color": "#7aa2ff",
-      "text": "Gurman: Apple to upgrade its AI servers in 2027",
-      "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/"
-    },
-    {
-      "tag": "Switch 2",
-      "color": "#ff3b30",
-      "text": "Lake launches on Switch 2 today with Christmas DLC",
-      "url": "https://nintendoeverything.com/lake-getting-a-nintendo-switch-2-version/"
-    },
-    {
-      "tag": "Games",
-      "color": "#34c759",
-      "text": "Simpsons Hit & Run remaster set for summer 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
+      "text": "Yooka-Laylee Impossible Lair hits Switch 2 today",
+      "url": "https://www.nintendolife.com/news/2026/12/video-heres-how-yooka-laylee-and-the-impossible-lair-performs-on-switch-2"
     }
   ]
 }
