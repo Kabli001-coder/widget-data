@@ -4,8 +4,8 @@
     {
       "tag": "AI",
       "color": "#7aa2ff",
-      "text": "Google launches Gemini agent that shops, calls and books for you; US first",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+      "text": "OpenAI launches Skydive: ChatGPT controls your Mac by voice; Pro users first",
+      "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
     },
     {
       "tag": "GTA 6",
@@ -16,20 +16,26 @@
     {
       "tag": "Apple",
       "color": "#c7c7cc",
-      "text": "Gurman: Apple plans 4 AI devices in 2027",
-      "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/"
+      "text": "Apple delays Watch AI listening features indefinitely",
+      "url": "https://www.marketscreener.com/news/apple-indefinitely-delays-launch-of-some-ai-powered-smartwatch-features-bloomberg-news-reports-ce7850dedd8af32c"
+    },
+    {
+      "tag": "AI",
+      "color": "#7aa2ff",
+      "text": "Google launches Gemini agent that shops and books",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+      "tag": "Nintendo",
+      "color": "#ff3b30",
+      "text": "Switch Online adds 3 SNES games incl. Umihara Kawase",
+      "url": "https://nintendoeverything.com/nintendo-switch-online-adds-new-snes-games-for-december-2026/"
     },
     {
       "tag": "Nintendo",
       "color": "#ff3b30",
       "text": "Report: Nintendo to curb eShop shovelware from Jan 6",
       "url": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop"
-    },
-    {
-      "tag": "Switch 2",
-      "color": "#ff3b30",
-      "text": "Yooka-Laylee Impossible Lair hits Switch 2 today",
-      "url": "https://www.nintendolife.com/news/2026/12/video-heres-how-yooka-laylee-and-the-impossible-lair-performs-on-switch-2"
     }
   ]
 }
